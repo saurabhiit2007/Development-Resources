@@ -30,9 +30,8 @@ extra_javascript:
 
 nav:
   - Home: index.md
-  - Fundamentals:
-      - Inference Basics: ./fundamentals/inference_basics.md
-
+  - UV: ./uv.md
+  - MkDocs: ./mkdocs_guide.md
   - References: index.md
 
 markdown_extensions:
